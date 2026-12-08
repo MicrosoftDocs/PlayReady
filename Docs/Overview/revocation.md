@@ -25,6 +25,15 @@ Revocation lists are refreshed on devices when they are not up to date. The revo
 
 Microsoft builds and maintains the revocation list and its versioning structure. PlayReady customers can download this list from the following link:
 
+### PlayReady 4.8 and Newer
+
+**PlayReady Revocation List(https): [https://aka.ms/revinfo2](https://aka.ms/revinfo2)**
+
+**PlayReady Revocation List(http): [https://go.microsoft.com/fwlink/?LinkId=2359173](https://go.microsoft.com/fwlink/?LinkId=2359173)**
+Microsoft builds and maintains the revocation list and its versioning structure. PlayReady customers can download this list from the following link:
+
+### PlayReady 4.7 and Older
+
 **PlayReady Revocation List(https): [https://aka.ms/revinfo](https://aka.ms/revinfo)**
 
 **PlayReady Revocation List(http): [https://go.microsoft.com/fwlink/?LinkId=110086](https://go.microsoft.com/fwlink/?LinkId=110086)**
