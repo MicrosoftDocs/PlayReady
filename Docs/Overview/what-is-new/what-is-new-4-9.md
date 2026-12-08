@@ -66,9 +66,6 @@ The previous schema remains supported for backward compatibility, so existing te
 * The .NET Core SDK has been migrated to .NET version 10.0.
 * Added ARM64 support on Windows and Linux, alongside the existing x64 support.
 * Added certificate soft-deprecation support, which caps the effective security level of affected devices at 2000 when enforced.
-* Added optional default license settings through `RMSDKConfig.UseDefaultLicenseSettings`.
-  * For settings that have not been explicitly configured, defaults include an uncompressed digital video Output Protection Level (OPL) of 300, HDCP Type 1, and a digital-only restriction on media-license play rights.
-  * Explicitly configured settings are preserved. This option is disabled by default.
 * License Server Time responses can now use a server-supplied UTC time.
   * Added a `ServerTime` query syntax argument to the CfgHandler for testing License Server Time responses.
 * Added support for custom revocation data providers.
@@ -82,7 +79,6 @@ This is merely an overview. Refer to the [Server API documentation](/dotnet/api/
 The following APIs were added:
 
 * `LicenseResponse.ServerTime` is a nullable `DateTime` property that specifies the UTC time to include in a License Server Time response. When it is not set, the current UTC time is used.
-* `RMSDKConfig.UseDefaultLicenseSettings` enables default license settings.
 * `RMSDKConfig.AllowDeviceSecurityDowngrade` enables security-level reduction for certificates matched by the soft-deprecation list.
 * `Certificate.OriginalSecurityLevel` exposes the security level declared in the certificate before any soft-deprecation adjustment.
 * The `IRevocationDataProvider` interface was added to support custom revocation data sources. It defines the `GetSnapshot` method, which returns a `RevocationDataSnapshot` containing revocation lists and allow-list entries, and the `RevocationDataChanged` event, which notifies the SDK when the underlying data changes.
